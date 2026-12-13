@@ -1,4 +1,4 @@
-Specific Rooms v1.1.0
+Specific Rooms v1.2.0
 
 Open index.html in a current desktop or mobile browser. Press “Enter this room” to start audio; browsers require this gesture. Presets, eight layer levels, room names, the timer, and Room Codes work without a server or network connection.
 
